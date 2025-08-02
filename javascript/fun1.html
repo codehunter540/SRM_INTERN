@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="inp1" type="text"> <br> <br> 
+    <input id="inp2" type="text">
+    <br> <br> 
+    <p id="res"></p>
+    <button onclick="add()">ADD</button>
+
+    <script>
+        function add(){
+            let inp1 = document.getElementById("inp1").value;
+            let inp2 = document.getElementById("inp2").value;
+            let result=parseInt(inp1) + parseInt(inp2)
+            // console.log(typeof(result));
+            // console.log(result);
+            // document.getElementById("res").textContent = result;  
+            let res1=document.getElementById('res')
+            res1.textContent=result
+
+        }
+    </script>
+</body>
+</html>

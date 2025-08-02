@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transition</title>
+    <style>
+        div{
+            height: 100px;
+            width: 100px;
+            background-color: red;
+            transition-property: width;
+            transition-timing-function:cubic-bezier(0.55, 0.085, 0.68, 0.53);
+            transition-duration: 2s;
+            transition-delay: 1s;
+
+        }
+        div:hover{
+            /* background-color: blue;
+            width: 300px; */
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <div>
+
+    </div>
+</body>
+</html>

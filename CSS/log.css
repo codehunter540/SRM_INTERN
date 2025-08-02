@@ -1,0 +1,31 @@
+body{
+    background-image: url(https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUyY2o3emZkZ2U5OWkzdGlsd3N3M2xjNXl6cmFsdnVhMWp0aXhybjl5ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xTiTnxpQ3ghPiB2Hp6/source.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    color: rgb(255, 255, 255);
+}
+
+div{
+    background-color: white;
+    height: 250px;
+    width: 350px;
+    margin-top: 150px;
+    padding: 10px;
+    background-color: transparent;
+    backdrop-filter: blur(20px);
+}
+input{
+    padding: 5px;
+}
+button{
+    padding: 6px;
+    width: 180px;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: transparent;
+    outline: 1px solid white;
+    color: white;
+}
